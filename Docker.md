@@ -4,3 +4,8 @@
 4) In version 2 services feature is available
 5) In version3 swarm feature is available
 
+
+-----------------------------------------------------------------
+1)docker run ubuntu cat /etc/*release*
+
+       This command specifies the specific version of ubuntu container
