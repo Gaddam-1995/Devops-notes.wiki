@@ -9,3 +9,8 @@
 1)docker run ubuntu cat /etc/*release*
 
        This command specifies the specific version of ubuntu container
+
+
+---------------------------------------------------
+docker container rm $(docker container ls -aq)
+This command will delete all containers that are available
