@@ -7,6 +7,9 @@
 
 https://user-images.githubusercontent.com/114181864/236227720-67dc4a44-2679-448f-a328-5feebec9c30a.png
 
+Kubernetes Architecture
+
+https://github.com/Gaddam-1995/Devops-notes/assets/114181864/41cec66e-9242-47e8-b128-88b1f647c806
 
 
 
