@@ -1,7 +1,7 @@
-1) In Kubernetes only pods & Nodes will have IP addresses not the containers
-2) where as in docker everything will have Ip addresses
-3) Replication controller will create replica in other nodes as well
-4) Replica sets will create replica of container only in the particular node 
+1) In Kubernetes only pods & Nodes will have IP addresses, not the containers
+2) whereas in docker everything will have Ip addresses
+3) Replication controller will create replicas in other nodes as well
+4) Replica sets will create replica of the container only in the particular node 
 
 ****`Yaml in Kubernetes`****
 
@@ -11,7 +11,9 @@ Kubernetes Architecture
 
 https://github.com/Gaddam-1995/Devops-notes/assets/114181864/41cec66e-9242-47e8-b128-88b1f647c806
 
+Deployment:
 
+    Rolling updates: These represent, the updates will occur for every alternate pod.
 
 
 
