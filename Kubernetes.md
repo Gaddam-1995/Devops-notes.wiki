@@ -21,7 +21,7 @@ Deployment:
 This acts as a mediator between the laptop and the pod in the node the mediator is a service
 
 service types:
-                Node Port
+                Node Port --- The port range is 30000 - 32767 (The algorithm used in it is "Random SessionAffinity")
                 Cluster IP
                 Load balancer
 
