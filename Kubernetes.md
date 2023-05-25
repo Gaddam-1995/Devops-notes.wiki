@@ -16,6 +16,20 @@ Deployment:
     Rolling updates: These represent, the updates will occur for every alternate pod.
 
 
+**Kubernetes service:**
+
+This acts as a mediator between the laptop and the pod in the node the mediator is a service
+
+service types:
+                Node Port
+                Cluster IP
+                Load balancer
+
+
+
+
+
+
 
 
 
